@@ -26,4 +26,4 @@
 
 Detailed portfolio covering IT infrastructure operations, cybersecurity, software development, and AI automation.
 
-📂 [View My Portfolio on Notion](https://climbing-anglerfish-a3a.notion.site/Michael-434401359ffe81df9308f4cafc25a62b?source=copy_link)
+
