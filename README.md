@@ -1,9 +1,6 @@
 # Michael
 
-**IT Infrastructure Engineer | Developer**
-
-- 🖥️ Financial IT Infrastructure Operations
-- ⚙️ System Monitoring, Batch Operations & Incident Response
+- 💼 I work at a financial company.
 - 🔐 Interested in Cybersecurity, Network Infrastructure & AI Automation
 - 💻 Developing Web and Desktop Applications
 - 🏥 Licensed Physical Therapist in South Korea
@@ -11,19 +8,6 @@
 
 ---
 
-## Professional Experience
-
-- IT Infrastructure Operations
-- Data Center Operations
-- System & Server Monitoring
-- Database Batch Operations
-- Incident Response & Recovery
-- Backup & Disaster Recovery Operations
-
----
-
 ## Professional Portfolio
 
-Detailed portfolio covering IT infrastructure operations, cybersecurity, software development, and AI automation.
-
-
+Personal portfolio covering cybersecurity, software development, and AI automation.
