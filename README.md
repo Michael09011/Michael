@@ -1,6 +1,6 @@
 # Michael
 
-- 💼 I work at a financial company.
+- 💼 Financial IT company
 - 🔐 Interested in Cybersecurity, Network Infrastructure & AI Automation
 - 💻 Developing Web and Desktop Applications
 - 🏥 Licensed Physical Therapist in South Korea
